@@ -1,0 +1,5 @@
+{
+    "_base": "https://raw.githubusercontent.com/dhillr/voicemails/main/",
+    "vocal_oneshot": ["samples/Vocal09_Db.wav"],
+    "vocals": ["samples/EndVocalLoop-16Bar_keyDMaj_120bpm.wav"]
+}
